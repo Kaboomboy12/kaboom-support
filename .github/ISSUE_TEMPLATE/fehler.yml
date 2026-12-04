@@ -1,0 +1,48 @@
+name: Fehler melden / Bug report
+description: Etwas funktioniert nicht oder es kommt eine Fehlermeldung.
+title: "[Fehler] "
+labels: ["fehler"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für die Meldung! Im Spiel `/kaboom bericht` eingeben, mit Strg+C kopieren und unten einfügen.
+        Thanks! Type `/kaboom bericht` in game, copy with Ctrl+C and paste it below.
+  - type: dropdown
+    id: addon
+    attributes:
+      label: Welches Addon? / Which addon?
+      options:
+        - Kaboom Kit
+        - Kaboom Capital
+        - Kaboom Capital Lite
+        - Kaboom Notizen
+        - Kaboom Looter
+        - Kaboom Professions
+        - Kaboom Greed/Need Observer
+        - weiß nicht / mehrere
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version des Addons / Addon version
+      description: Steht im Bericht oder in /kaboom unter „Addons“.
+      placeholder: z. B. 1.5.0
+  - type: textarea
+    id: what
+    attributes:
+      label: Was ist passiert? / What happened?
+      description: Was hast du gemacht, was hast du erwartet, was kam stattdessen?
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Bericht aus dem Spiel / In-game report (/kaboom bericht)
+      render: text
+  - type: textarea
+    id: shots
+    attributes:
+      label: Screenshots
+      description: Bitte ohne Chat und ohne Namen anderer Spieler.

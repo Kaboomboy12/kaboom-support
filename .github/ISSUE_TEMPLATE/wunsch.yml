@@ -1,0 +1,30 @@
+name: Wunsch / Idee – Feature request
+description: Ein Vorschlag für eine neue Funktion oder Verbesserung.
+title: "[Wunsch] "
+labels: ["wunsch"]
+body:
+  - type: dropdown
+    id: addon
+    attributes:
+      label: Welches Addon? / Which addon?
+      options:
+        - Kaboom Kit
+        - Kaboom Capital
+        - Kaboom Capital Lite
+        - Kaboom Notizen
+        - Kaboom Looter
+        - Kaboom Professions
+        - Kaboom Greed/Need Observer
+        - weiß nicht / mehrere
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Was wünschst du dir? / What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Wofür brauchst du das? / Why?
