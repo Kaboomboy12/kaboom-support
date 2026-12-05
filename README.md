@@ -3,7 +3,7 @@
 **Deutsch** · [English below](#english)
 
 Hier meldest du Fehler und Wünsche zu den Kaboom-Addons für World of Warcraft:
-Kaboom Kit, Kaboom Capital, Kaboom Capital Lite, Kaboom Notizen, Kaboom Looter, Kaboom Professions und Kaboom Greed/Need Observer.
+Kaboom Kit, Kaboom Capital, Kaboom Capital Lite, Kaboom Notizen, Kaboom Looter, Kaboom Professions, Kaboom Greed/Need Observer und Kaboom Abenteurerrucksack.
 
 ## Fehler melden
 1. Im Spiel `/kaboom bericht` eingeben (oder `/kaboom` → Reiter **Hilfe** → „Bericht erstellen“).
@@ -21,7 +21,7 @@ Der Bericht enthält nur Spielversion, Sprache, Einstellungen, Addon-Versionen u
 ## English
 
 This is where you report bugs and ideas for the Kaboom World of Warcraft addons
-(Kaboom Kit, Capital, Capital Lite, Notes, Looter, Professions, Greed/Need Observer).
+(Kaboom Kit, Capital, Capital Lite, Notes, Looter, Professions, Greed/Need Observer, Adventurer's Backpack).
 
 **Report a bug:** type `/kaboom bericht` in game (or `/kaboom` → **Hilfe** tab → "Bericht erstellen"), copy it with **Ctrl+C**, then open **Issues → New issue → Fehler melden** and paste it. Add a short description of what happened; screenshots help.
 

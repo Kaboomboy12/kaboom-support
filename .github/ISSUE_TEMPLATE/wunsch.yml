@@ -15,6 +15,7 @@ body:
         - Kaboom Looter
         - Kaboom Professions
         - Kaboom Greed/Need Observer
+        - Kaboom Abenteurerrucksack / Adventurer's Backpack
         - weiß nicht / mehrere
     validations:
       required: true
