@@ -8,7 +8,7 @@ body:
     attributes:
       label: Welches Addon? / Which addon?
       options:
-        - Kaboom Kit
+        - Kaboom Hub
         - Kaboom Capital
         - Kaboom Capital Lite
         - Kaboom Notizen
